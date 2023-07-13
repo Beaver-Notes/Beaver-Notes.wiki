@@ -33,13 +33,17 @@ For detailed instructions and contribution guidelines, please refer to our [Cont
 We have a range of tasks you can contribute to, both for app development and documentation. Check out the following examples:
 
 ### App Development To-Dos
-- [ ] Implement a dark mode theme option.
-- [ ] Enhance the search functionality to support tags and keywords.
-- [ ] Improve data synchronization across multiple devices.
+- [ ] Implement a checklist function for better task management.
+- [ ] Fix minor graphics bugs to improve visual aesthetics.
+- [ ] Enhance app customization options for a personalized experience.
+- [ ] Implement menubar functions for quick access to key features.
+- [ ] Add a language switcher in Settings to support multi-language usage.
 ### Documentation To-Dos
-- [ ] Write a comprehensive user guide for new users.
-- [ ] Create a troubleshooting section to address common issues.
-- [ ] Update the API documentation for developers.
+- [ ] Write a comprehensive user guide to help new users get started.
+- [ ] Create a troubleshooting section to address common issues and provide solutions.
+- [ ] Develop a guide for developers on extending and customizing Beaver Notes.
+### Miscellaneous To-Dos
+- [ ] Translate the app to make it accessible to users in different languages.
 
 ## Communication Channels
 
