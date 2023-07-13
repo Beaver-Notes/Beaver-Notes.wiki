@@ -26,7 +26,7 @@ Beaver Notes is an open-source note-taking app that prioritizes simplicity, priv
 5. Commit and push your changes to your forked repository.
 6. Open a pull request to merge your changes into the main Beaver Notes repository.
 
-For detailed instructions and contribution guidelines, please refer to our [Contributing Guidelines](https://chat.openai.com/link-to-contributing-guidelines).
+For detailed instructions and contribution guidelines, please refer to our [Contributing Guidelines](https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines#documentation-contributions).
 
 ## List of To-Dos
 
