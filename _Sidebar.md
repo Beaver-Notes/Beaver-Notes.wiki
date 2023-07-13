@@ -1,2 +1,2 @@
-- [Home](./home.md)
+- [Collaboration Hub](./home.md)
 
