@@ -4,7 +4,7 @@ Thank you for your interest in contributing to Beaver Notes! By contributing, yo
 
 ## Code of Conduct
 
-Please familiarize yourself with our [Code of Conduct](https://chat.openai.com/link-to-code-of-conduct) before participating in any project-related activities. We expect all contributors to adhere to the principles of respect, inclusivity, and professionalism.
+Please familiarize yourself with our [Code of Conduct](https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct) before participating in any project-related activities. We expect all contributors to adhere to the principles of respect, inclusivity, and professionalism.
 
 ## Getting Started
 
