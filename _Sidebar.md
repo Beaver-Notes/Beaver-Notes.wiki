@@ -10,4 +10,4 @@
 [home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki
 [guidelines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
 [conduct]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct
-[installation]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Installation
+[installation]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Installation-Guide
