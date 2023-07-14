@@ -1,5 +1,3 @@
-Installation Guide
-
 ## Windows:
 1. * Visit the Beaver Notes [download page](https://www.beavernotes.com/download.html).
 2. * Choose the appropriate version for your system architecture: x64 or Arm64.
