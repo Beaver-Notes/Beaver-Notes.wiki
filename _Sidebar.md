@@ -15,5 +15,5 @@
 [conduct]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct
 [installation]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Installation-Guide
 [getting-started]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/getting-started
-[involved]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/involved
+[involved]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/get-involved
 [ideas]: https://github.com/Daniele-rolli/Beaver-notes/wiki/ideas
