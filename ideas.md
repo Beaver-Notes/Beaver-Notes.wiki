@@ -1,7 +1,6 @@
 This section is dedicated to developers who want to contribute to the development and improvement of Beaver Notes. Share your ideas, suggestions, and feature requests here to help shape the future of the app. Together, we can make Beaver Notes even better! Feel free to browse through the existing ideas and add your own. Remember to follow our contribution guidelines when submitting your ideas.
 
 1. Accent Color Selection
-
 Implement a feature that allows users to select their preferred accent color within Beaver Notes, similar to the accent color selection available in Mac OS. This will provide users with the ability to personalize the app's interface, adding a touch of customization and enhancing the visual experience.
 
 2. Mobile App for iPad and Android Tablets (No Synchronization)
