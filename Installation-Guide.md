@@ -19,7 +19,7 @@ Not sure which architecture your device uses? You can determine your system arch
 
 ## macOS:
 
-1. Go to the Beaver Notes [download page](https://chat.openai.com/link-to-download-page).
+1. Go to the Beaver Notes [download page](https://www.beavernotes.com/download.html).
 2. Select the version compatible with macOS.
 3. Click on the download button to download the Beaver Notes installer (.dmg file).
 4. Once the download is complete, locate the downloaded file.
