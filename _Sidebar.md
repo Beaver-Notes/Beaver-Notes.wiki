@@ -5,4 +5,4 @@
 
 [home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki
 [guidelines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
-[conduct]: https://github.com/myproject/wiki/User-manual
+[conduct]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct
