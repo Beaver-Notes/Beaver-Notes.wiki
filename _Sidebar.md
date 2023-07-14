@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
-* [Contributing guide lines][guide-lines]
+* [Contributing Guidelines][guidelines]
 * [Code of conduct][conduct]
 
 [home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki
-[guide-lines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
+[guidelines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
 [conduct]: https://github.com/myproject/wiki/User-manual
