@@ -4,7 +4,7 @@
 * [Code of conduct][conduct]
 
 # User Guide
-* [Installation][installation]
+* [Installation Guide][installation]
 # Dev Guide
 
 [home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki
