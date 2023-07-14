@@ -8,6 +8,7 @@
 * [Getting Started][getting-started]
 # Dev Guide
 * [Ideas for devs][ideas]
+
 [home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki
 [guidelines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
 [conduct]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct
