@@ -1,0 +1,1 @@
+Thank you for your interest in contributing to Beaver Notes! We value your contributions and appreciate your help in making Beaver Notes even better. Here are some ways you can get involved:
