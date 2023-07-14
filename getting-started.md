@@ -7,13 +7,7 @@ Code Blocks
 
 To add a code block, use triple backticks (```) at the beginning and end of your code. You can specify the language for syntax highlighting by adding the language name after the backticks, such as javascript. Beaver Notes supports code highlighting for various programming languages.
 
-**cpp**
-`#include <iostream>`
-
-`int main() {`
-  `std::cout << "Hello, World!";`
-  `return 0;`
-`}`
+<img width="739" alt="Screenshot 2023-07-14 at 11 57 34 AM" src="https://github.com/Daniele-rolli/Beaver-Notes/assets/67503004/190fe868-5f48-4ccc-90e9-3c6b16aecf65">
 
 Text Formatting
 
