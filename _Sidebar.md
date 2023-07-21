@@ -10,7 +10,7 @@
 * [Get Involved][involved]
 * [Ideas for devs][ideas]
 
-[home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki
+[home]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Welcome-to-the-Beaver-Notes-Collaboration-Hub
 [guidelines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
 [conduct]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct
 [installation]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Installation-Guide
