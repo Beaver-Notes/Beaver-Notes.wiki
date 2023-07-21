@@ -1,3 +1,5 @@
+# Welcome to the Beaver Notes Collaboration Hub
+
 We're delighted that you're interested in contributing to the Beaver Notes project! This collaboration hub serves as a space for both app development and documentation contributions. Whether you're a developer, designer, writer, or enthusiastic user, we welcome your involvement in shaping the future of Beaver Notes.
 
 ## Project Overview
