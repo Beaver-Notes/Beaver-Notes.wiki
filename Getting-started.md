@@ -1,4 +1,3 @@
-Markdown
 Beaver Notes supports markdown formatting, allowing you to write in markdown syntax directly within the editor. Markdown provides a convenient way to format and structure your notes. From code blocks to text formatting, Beaver Notes supports a variety of markdown elements. Here are some examples:
 
 ## Code Blocks
