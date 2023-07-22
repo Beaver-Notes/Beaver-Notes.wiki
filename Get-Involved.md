@@ -39,9 +39,11 @@ Before submitting your pull request, build the whole application using the follo
 * To build the application for x64 architecture, run the following command:
 
 `yarn build && yarn electron-builder build --config electron-builder.config.js --mac --windows --x64`
+
 * To build the application for arm64 architecture, run the following command:
 
 `yarn build && yarn electron-builder build --config electron-builder.config.js --mac --windows --arm64`
+
 These commands will build the Beaver Notes application for the specified architecture and create the distribution packages for macOS and Windows.
 
 ## Resources for New Contributors
