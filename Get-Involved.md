@@ -21,12 +21,15 @@ Before you can contribute to Beaver Notes, you'll need to set up your developmen
 
 1. Clone the Repository:
 * First, you'll need to clone the Beaver Notes repository from GitHub to your local machine. Open a terminal or command prompt and run the following command:
+
 `git clone https://github.com/Daniele-rolli/Beaver-Notes.git`
 * This will create a local copy of the repository on your machine.
 2. Install Dependencies:
 * Navigate to the project directory using the terminal:
+
 `cd Beaver-Notes`
 * Now, install the required dependencies using yarn. Ensure that you have Node.js (version 14 or higher), npm, and yarn installed before running the following command:
+
 `yarn install`
 * This will download and install all the necessary packages and dependencies specified in the package.json file.
 ## Building the Application
@@ -34,8 +37,10 @@ Before you can contribute to Beaver Notes, you'll need to set up your developmen
 Before submitting your pull request, build the whole application using the following commands:
 
 * To build the application for x64 architecture, run the following command:
+
 `yarn build && yarn electron-builder build --config electron-builder.config.js --mac --windows --x64`
 * To build the application for arm64 architecture, run the following command:
+
 `yarn build && yarn electron-builder build --config electron-builder.config.js --mac --windows --arm64`
 These commands will build the Beaver Notes application for the specified architecture and create the distribution packages for macOS and Windows.
 
