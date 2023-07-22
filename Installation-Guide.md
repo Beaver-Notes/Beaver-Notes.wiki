@@ -1,11 +1,11 @@
 ## Windows:
-1. * Visit the Beaver Notes [download page](https://www.beavernotes.com/download.html).
-2. * Choose the appropriate version for your system architecture: x64 or Arm64.
-3. * Click on the download button to download the Beaver Notes installer (.exe file).
-4. * Once the download is complete, locate the downloaded file.
-5. * Double-click the installer to start the installation process.
-6. * Follow the on-screen instructions to complete the installation.
-7. * After the installation is finished, you can launch Beaver Notes from the desktop shortcut or Start menu.
+1.  Visit the Beaver Notes [download page](https://www.beavernotes.com/download.html).
+2.  Choose the appropriate version for your system architecture: x64 or Arm64.
+3.  Click on the download button to download the Beaver Notes installer (.exe file).
+4.  Once the download is complete, locate the downloaded file.
+5.  Double-click the installer to start the installation process.
+6.  Follow the on-screen instructions to complete the installation.
+7.  After the installation is finished, you can launch Beaver Notes from the desktop shortcut or Start menu.
 
 ### Minimum System Requirements:
 
