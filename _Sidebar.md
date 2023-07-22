@@ -5,7 +5,7 @@
 
 # User Guide
 * [Installation Guide][installation]
-* [Getting Started][getting-started]
+* [Markdown][markdown]
 # Dev Guide
 * [Get Involved][involved]
 * [Ideas for devs][ideas]
@@ -14,6 +14,6 @@
 [guidelines]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Contributing-Guidelines
 [conduct]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Code-of-Conduct
 [installation]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/Installation-Guide
-[getting-started]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/getting-started
+[markdown]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/getting-started
 [involved]: https://github.com/Daniele-rolli/Beaver-Notes/wiki/get-involved
 [ideas]: https://github.com/Daniele-rolli/Beaver-notes/wiki/ideas
